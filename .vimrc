@@ -46,8 +46,6 @@ nnoremap <BS> :b#<CR>
 nnoremap <S-Tab> :bprevious<CR>
 nnoremap <Tab> :bnext<CR>
 nnoremap <space>w :w<CR>
-" nnoremap <Esc><Esc> :w<CR>
-" inoremap <Esc><Esc> <C-o>:w<CR>
 nnoremap <silent><CR> :noh<CR>
 nnoremap <space>f :find *
 nnoremap <space>s :sfind *
