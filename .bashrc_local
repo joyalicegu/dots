@@ -9,7 +9,7 @@ alias wgetpdf='wget -e robots=off -nv -r -l 1 -nH -A pdf'
 # rclone aliases
 alias dsremove="find . -name '.DS_Store' -type f -delete"
 alias rclone="rclone -P"
-alias sup="rclone -P sync ~/sync/ drive:sync/ --no-update-modtime --copy-links"
+alias sup="rclone -P sync ~/sync/ drive:$(hostname)/ --no-update-modtime --copy-links"
 
 # personal
 alias reminisce='jrnl -today-in-history --format markdown | glow -p -'
