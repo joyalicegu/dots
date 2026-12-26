@@ -179,6 +179,9 @@ binds {
     Ctrl+Shift+Print { spawn-sh "noctalia msg screenshot-annotate"; }
     Alt+Print { screenshot-window; }
 
+    // emoji input
+    Mod+E { spawn-sh "bemoji -t"; }
+
     // the following are more or less the stock niri keybinds
 
     // Mod-Shift-/, which is usually the same as Mod-?, shows a list of important hotkeys
