@@ -1,7 +1,7 @@
 input {
     keyboard {
         xkb {
-            options "ctrl:nocaps" // use caps as control
+            options "compose:ralt,ctrl:nocaps"
         }
     }
 
