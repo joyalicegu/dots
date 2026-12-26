@@ -13,6 +13,7 @@
 !.config/systemd/user/wlsunset.service
 !.gitconfig
 !.gitignore
+!.local/share/bemoji/kaomoji.txt
 !.profile
 !.tmux.conf
 !.vimrc
