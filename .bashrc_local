@@ -13,3 +13,8 @@ alias sup="rclone -P sync ~/sync/ drive:$(hostname)/ --no-update-modtime --copy-
 
 # personal
 alias reminisce='jrnl -today-in-history --format markdown | glow -p -'
+
+# zoxide
+if command -v zoxide >/dev/null 2>&1; then
+    eval "$(zoxide init bash)"
+fi
