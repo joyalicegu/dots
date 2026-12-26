@@ -1,18 +1,17 @@
-export BASH_SILENCE_DEPRECATION_WARNING=1
+# personal
+alias reminisce='jrnl -today-in-history --format markdown | glow -p -'
 
-# misc
-alias town="ssh town -t 'tmux attach || tmux'"
-alias townpush='rsync -irc --exclude=".*" ~/repos/public_html/ town:~/public_html/'
-alias wgetwg='wget -nd -nH -r -l 1 -H -D i.4cdn.org -A png,gif,jpg,jpeg -R s.png,s.gif,s.jpg,s.jpeg'
-alias wgetpdf='wget -e robots=off -nv -r -l 1 -nH -A pdf'
-
-# rclone aliases
-alias dsremove="find . -name '.DS_Store' -type f -delete"
+# rclone
 alias rclone="rclone -P"
 alias sup="rclone -P sync ~/sync/ drive:$(hostname)/ --no-update-modtime --copy-links"
 
-# personal
-alias reminisce='jrnl -today-in-history --format markdown | glow -p -'
+# town
+alias town="ssh town -t 'tmux attach || tmux'"
+alias townpush='rsync -irc --exclude=".*" ~/repos/public_html/ town:~/public_html/'
+
+# wget
+# alias wgetwg='wget -nd -nH -r -l 1 -H -D i.4cdn.org -A png,gif,jpg,jpeg -R s.png,s.gif,s.jpg,s.jpeg'
+# alias wgetpdf='wget -e robots=off -nv -r -l 1 -nH -A pdf'
 
 # zoxide
 if command -v zoxide >/dev/null 2>&1; then
