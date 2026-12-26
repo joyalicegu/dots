@@ -2,7 +2,7 @@
 !.bash_aliases
 !.bashrc
 !.bashrc_local
-!.config/ghostty/config
+!.config/ghostty/config.ghostty
 !.config/mpv/input.conf
 !.config/mpv/mpv.conf
 !.config/mpv/script-opts/playlistmanager.conf

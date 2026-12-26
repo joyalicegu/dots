@@ -1,0 +1,17 @@
+# appearance
+font-family = "IBM Plex Mono"
+font-style = "Italic"
+font-size = 12
+theme = "Catppuccin Mocha"
+gtk-titlebar-style = tabs
+gtk-wide-tabs = false
+window-theme = ghostty
+window-padding-x = 12
+window-padding-y = 12
+window-padding-balance = true
+
+# copy on select
+copy-on-select = clipboard
+
+# shell and shell integration
+shell-integration-features = ssh-env,ssh-terminfo,no-cursor
