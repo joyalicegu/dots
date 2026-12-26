@@ -1,0 +1,6 @@
+[Unit]
+Description=Notify on %i failure
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/notify-send -u critical "🦉 hoo… %i failed" "journalctl --user -u %i"

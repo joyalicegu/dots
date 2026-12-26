@@ -1,0 +1,10 @@
+[Unit]
+Description=Cat nap reminders at night
+
+[Timer]
+Unit=cat-nap.service
+OnCalendar=*-*-* 22,23,0..5:00/30:00
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

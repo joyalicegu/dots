@@ -1,0 +1,6 @@
+[Unit]
+Description=Cat suggests a long nap
+
+[Service]
+Type=oneshot
+ExecStart=%h/bin/cat-nap
