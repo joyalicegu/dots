@@ -9,6 +9,7 @@
 !.config/mpv/scripts/
 !.config/niri/config.kdl
 !.config/ranger/rc.conf
+!.config/systemd/user/wlsunset.service
 !.gitconfig
 !.gitignore
 !.profile
