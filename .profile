@@ -3,8 +3,11 @@
 # exists.
 
 path_prepend() {
-    if [ -d "$1" ] && [[ ":$PATH:" != *":$1:"* ]]; then
-        PATH="$1:$PATH"
+    if [ -d "$1" ]; then
+        case ":$PATH:" in
+            *":$1:"*) ;;
+            *) PATH="$1${PATH:+:$PATH}" ;;
+        esac
     fi
 }
 
@@ -21,5 +24,5 @@ export LANG=en_US.UTF-8
 export CLICOLOR=1
 
 if [ -n "$BASH_VERSION" ] && [ -f "$HOME/.bashrc" ]; then
-    source "$HOME/.bashrc"
+    . "$HOME/.bashrc"
 fi
