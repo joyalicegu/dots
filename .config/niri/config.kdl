@@ -130,6 +130,19 @@ hotkey-overlay {
 
 // prefer-no-csd // ask clients to omit client-side decorations
 
+// start fcitx5
+spawn-at-startup "fcitx5" "-d"
+
+environment {
+    XMODIFIERS "@im=fcitx" // fcitx5 compat with x11 apps
+}
+
+// float fcitx5 input window
+window-rule {
+    match app-id="fcitx" title="^Fcitx5 Input Window$"
+    open-floating true
+}
+
 // float Firefox picture-in-picture player
 window-rule {
     match app-id=r#"firefox$"# title="^Picture-in-Picture$"

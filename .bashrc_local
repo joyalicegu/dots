@@ -17,3 +17,6 @@ alias townpush='rsync -irc --exclude=".*" ~/repos/public_html/ town:~/public_htm
 if command -v zoxide >/dev/null 2>&1; then
     eval "$(zoxide init bash)"
 fi
+
+# yazi
+alias r="yazi"
