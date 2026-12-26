@@ -2,6 +2,7 @@
 !.bash_aliases
 !.bashrc
 !.bashrc_local
+!.config/fontconfig/fonts.conf
 !.config/ghostty/config.ghostty
 !.config/mpv/input.conf
 !.config/mpv/mpv.conf
