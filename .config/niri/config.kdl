@@ -149,6 +149,12 @@ window-rule {
     open-floating true
 }
 
+// maximize anki
+window-rule {
+    match app-id="anki"
+    open-maximized true
+}
+
 // screenshot location
 screenshot-path "~/screenshots/screenshot_%Y%m%d_%H%M%S.png"
 
