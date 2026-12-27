@@ -15,8 +15,8 @@
 !.config/systemd/user/cat-nap-night.timer
 !.config/systemd/user/cat-nap.service
 !.config/systemd/user/notify-failure@.service
-!.config/systemd/user/restic-backup.service
-!.config/systemd/user/restic-backup.timer
+!.config/systemd/user/restic-backup@.service
+!.config/systemd/user/restic-backup@.timer
 !.config/systemd/user/wlsunset.service
 !.gitconfig
 !.gitignore

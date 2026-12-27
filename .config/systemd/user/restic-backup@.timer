@@ -1,0 +1,14 @@
+[Unit]
+Description=Daily restic backup to %i
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+RandomizedDelaySec=15m
+
+[Install]
+WantedBy=timers.target
+
+# start with
+# systemctl --user enable --now restic-backup@SUFFIX.timer
+# where SUFFIX is the suffix of the wrapper script

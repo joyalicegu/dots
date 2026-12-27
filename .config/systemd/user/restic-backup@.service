@@ -1,11 +1,11 @@
 [Unit]
-Description=Daily Restic backup
+Description=Restic backup to %i
 OnFailure=notify-failure@%n.service
 StartLimitIntervalSec=1h
 StartLimitBurst=3
 
 [Service]
+Type=oneshot
 Restart=on-failure
 RestartSec=5min
-Type=oneshot
-ExecStart=%h/bin/restic-drive backup
+ExecStart=%h/bin/restic-%i backup
