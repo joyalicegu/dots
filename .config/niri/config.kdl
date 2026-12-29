@@ -128,7 +128,7 @@ hotkey-overlay {
     skip-at-startup // don't show the hotkey overlay at startup
 }
 
-// prefer-no-csd // ask clients to omit client-side decorations
+prefer-no-csd // ask clients to omit client-side decorations
 
 // start fcitx5
 spawn-at-startup "fcitx5" "-d"
