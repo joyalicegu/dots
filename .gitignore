@@ -18,6 +18,7 @@
 !.config/systemd/user/restic-backup@.service
 !.config/systemd/user/restic-backup@.timer
 !.config/systemd/user/wlsunset.service
+!.config/zathura/zathurarc
 !.gitconfig
 !.gitignore
 !.local/share/bemoji/kaomoji.txt
