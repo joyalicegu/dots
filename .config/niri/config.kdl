@@ -155,6 +155,19 @@ window-rule {
     open-maximized true
 }
 
+// firefox: default to two thirds
+window-rule {
+    match app-id=r#"firefox$"#
+    exclude title="^Picture-in-Picture$"
+    default-column-width { proportion 0.66667; }
+}
+
+// obsidian: default to one third
+window-rule {
+    match app-id=r#"obsidian$"#
+    default-column-width { proportion 0.33333; }
+}
+
 // screenshot location
 screenshot-path "~/screenshots/screenshot_%Y%m%d_%H%M%S.png"
 
