@@ -24,6 +24,7 @@
 !.gitconfig
 !.gitignore
 !.local/share/bemoji/kaomoji.txt
+!.local/share/flatpak/overrides/com.interversehq.qView
 !.local/share/flatpak/overrides/md.obsidian.Obsidian
 !.profile
 !.tmux.conf
