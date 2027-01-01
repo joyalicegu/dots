@@ -130,12 +130,15 @@ hotkey-overlay {
 
 prefer-no-csd // ask clients to omit client-side decorations
 
-// start fcitx5
-spawn-at-startup "fcitx5" "-d"
-
 environment {
     XMODIFIERS "@im=fcitx" // fcitx5 compat with x11 apps
+    GTK_IM_MODULE "fcitx"
+    QT_IM_MODULE "fcitx"
 }
+
+// start fcitx5
+// need to unset these so we don't get the wayland diagnose pop-up
+spawn-at-startup "env" "-u" "GTK_IM_MODULE" "-u" "QT_IM_MODULE" "fcitx5" "-d"
 
 // float fcitx5 input window
 window-rule {

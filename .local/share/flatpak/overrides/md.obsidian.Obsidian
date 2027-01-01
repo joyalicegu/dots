@@ -1,0 +1,2 @@
+[Environment]
+OBSIDIAN_USER_FLAGS=--enable-features=UseOzonePlatform --ozone-platform=wayland --enable-wayland-ime

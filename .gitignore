@@ -3,6 +3,8 @@
 !.bash_aliases
 !.bashrc
 !.bashrc_local
+!.config/fcitx5/config
+!.config/fcitx5/profile
 !.config/fontconfig/fonts.conf
 !.config/ghostty/config.ghostty
 !.config/mpv/input.conf
@@ -22,6 +24,7 @@
 !.gitconfig
 !.gitignore
 !.local/share/bemoji/kaomoji.txt
+!.local/share/flatpak/overrides/md.obsidian.Obsidian
 !.profile
 !.tmux.conf
 !.vimrc
