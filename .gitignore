@@ -1,5 +1,4 @@
 *
-!.README.md
 !.bash_aliases
 !.bashrc
 !.bashrc_local
@@ -29,3 +28,5 @@
 !.profile
 !.tmux.conf
 !.vimrc
+!README.md
+!pkgs.md
