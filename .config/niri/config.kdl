@@ -107,6 +107,9 @@ recent-windows {
 // start noctalia
 spawn-at-startup "noctalia"
 
+// usb automount
+spawn-at-startup "udiskie" "--automount" "--notify" "--tray"
+
 // allow notification actions and window activation from noctalia
 debug {
     honor-xdg-activation-with-invalid-serial
